@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorHaven | Premium Dining Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo"><i class="fas fa-utensils"></i>Flavor<span>Haven</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reservation">Reservation</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Flavor Haven</h1>
+            <p>Delicious food, cozy environment with passion since 2020</p>
+            <div class="hero-btns">
+                <a href="#reservation" class="btn">Reserve Table</a>
+                <a href="#menu" class="btn btn-secondary">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>Established in 2020 by Chef Shahyan Ahmed Kiani, FlavorHaven has been serving authentic Pakistani cuisine for over 4 years. Our philosophy centers on using traditional cooking methods with the finest locally-sourced ingredients to craft dishes that bring families together.</p>
+                    <p>We take pride in our warm, welcoming atmosphere where every guest feels like family. Our team of passionate chefs work tirelessly to deliver exceptional experiences that celebrate the rich culinary heritage of Pakistan.</p>
+                    <p>From our signature biryanis to our tender kebabs, every dish is prepared with the same care and attention that you'd find in a Pakistani home. Join us for a truly memorable dining experience.</p>
+                    <span class="signature">Chef Shahyan Ahmed Kiani</span>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Male chef preparing food">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Culinary Delights</h2>
+            
+            <div class="menu-tabs">
+                <button class="tab-btn active">Starters</button>
+                <button class="tab-btn">Main Course</button>
+                <button class="tab-btn">Desserts</button>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Starters -->
+                <div class="menu-category">
+                    <div class="category-header">Starters</div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Chicken Seekh Roll">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Chicken Seekh Roll</div>
+                                <div class="item-desc">Spiced chicken seekh wrapped in naan with mint chutney</div>
+                            </div>
+                            <div class="item-price">Rs. 350</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1625938140774-7da26eaa1bae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Samosa Chaat">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Samosa Chaat</div>
+                                <div class="item-desc">Crispy samosas topped with yogurt, tamarind chutney, and spices</div>
+                            </div>
+                            <div class="item-price">Rs. 280</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1603360946369-dc9bbd814503?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Chicken Tikka">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Chicken Tikka</div>
+                                <div class="item-desc">Marinated chicken pieces grilled to perfection with spices</div>
+                            </div>
+                            <div class="item-price">Rs. 450</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Main Course -->
+                <div class="menu-category">
+                    <div class="category-header">Main Course</div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Hyderabadi Biryani">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Hyderabadi Biryani</div>
+                                <div class="item-desc">Fragrant basmati rice layered with tender mutton and aromatic spices</div>
+                            </div>
+                            <div class="item-price">Rs. 650</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Dal Makhani">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Dal Makhani</div>
+                                <div class="item-desc">Creamy black lentils slow-cooked with butter and spices</div>
+                            </div>
+                            <div class="item-price">Rs. 380</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1603360946369-dc9bbd814503?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Karahi Chicken">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Karahi Chicken</div>
+                                <div class="item-desc">Chicken cooked in traditional karahi with tomatoes, green chilies, and spices</div>
+                            </div>
+                            <div class="item-price">Rs. 750</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desserts -->
+                <div class="menu-category">
+                    <div class="category-header">Desserts</div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1625944525533-473f1f0d1e41?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Gulab Jamun">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Gulab Jamun</div>
+                                <div class="item-desc">Soft milk-solid dumplings soaked in rose-flavored sugar syrup</div>
+                            </div>
+                            <div class="item-price">Rs. 180</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Kheer">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Kheer</div>
+                                <div class="item-desc">Creamy rice pudding with cardamom, nuts, and saffron</div>
+                            </div>
+                            <div class="item-price">Rs. 160</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1625944525533-473f1f0d1e41?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Jalebi">
+                            </div>
+                            <div class="item-content">
+                                <div class="item-name">Jalebi</div>
+                                <div class="item-desc">Crispy spiral-shaped sweets soaked in sugar syrup</div>
+                            </div>
+                            <div class="item-price">Rs. 150</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <h2 class="section-title">Make a Reservation</h2>
+            <div class="reservation-form">
+                <form id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Your email">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date">
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" min="17:00" max="23:00">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests">
+                                <option value="">Select guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7+">7 or more</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="special">Special Requests</label>
+                            <input type="text" id="special" placeholder="Any special requests">
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Reserve Table</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Guest Experiences</h2>
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The Hyderabadi Biryani at FlavorHaven is simply the best in Karachi! The spices were perfectly balanced and the meat was so tender. A must-visit for biryani lovers."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmed Ali">
+                        </div>
+                        <div class="author-info">
+                            <h4>Ahmed Ali</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" style="display: none;">
+                    <p class="testimonial-text">"I've been coming to FlavorHaven for family dinners since 2021. The Karahi Chicken is my favorite - it tastes just like my mother's but even better. The staff is incredibly hospitable."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Fatima Khan">
+                        </div>
+                        <div class="author-info">
+                            <h4>Fatima Khan</h4>
+                            <p>Food Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" style="display: none;">
+                    <p class="testimonial-text">"As someone who appreciates authentic Pakistani cuisine, I can say FlavorHaven does it right. The dal makhani is creamy and rich, just as it should be. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Usman Sheikh">
+                        </div>
+                        <div class="author-info">
+                            <h4>Usman Sheikh</h4>
+                            <p>Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Ambiance</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Restaurant interior">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Dining Room</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Fine dining">
+                    <div class="gallery-overlay">
+                        <h3>Private Dining Area</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Wine cellar">
+                    <div class="gallery-overlay">
+                        <h3>Traditional Kitchen</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 MM Alam Road, Lahore</p>
+                        <p><i class="fas fa-phone"></i> +92 42 1234567</p>
+                        <p><i class="fas fa-envelope"></i> info@flavorhaven.com.pk</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Opening Hours</h3>
+                    <p>Lunch: 12:00 PM - 3:00 PM</p>
+                    <p>Dinner: 7:00 PM - 11:00 PM</p>
+                    <p>Sunday: Closed</p>
+                    <p>Monday-Saturday: Open</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates on special events and seasonal menus.</p>
+                    <form>
+                        <input type="email" placeholder="Your email address" style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: none;">
+                        <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2020-2025 FlavorHaven. All rights reserved. | Established by Chef Shahyan Ahmed Kiani</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
