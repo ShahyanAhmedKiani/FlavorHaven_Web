@@ -1,6 +1,10 @@
 # 🍽️ FlavorHaven Website
 
 **FlavorHaven** is a responsive, modern restaurant website showcasing a premium dining experience featuring authentic and delicious Pakistani cuisine. It was created and designed by **Shahyan Ahmed Kiani** to highlight menu offerings, customer experiences, reservation options, and contact information. 
+
+## 🌐 Website Preview
+
+![FlavorHaven Website Screenshot](FlavourHeaven.png)
 **Link**:https://shahyanahmedkiani.github.io/FlavorHaven_Web/
 ---
 
